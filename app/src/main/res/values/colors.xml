@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="hunt_night">#0E1022</color>
+    <color name="hunt_panel">#1A1D3A</color>
+    <color name="hunt_neon_pink">#FF3D81</color>
+    <color name="hunt_neon_cyan">#22E4FF</color>
+    <color name="hunt_text_bright">#F4F6FF</color>
+    <color name="hunt_text_soft">#A9B0D6</color>
+</resources>

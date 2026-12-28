@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">YouTubeSearch</string>
+    <string name="hunt_logo">ClipHunter</string>
+    <string name="hunt_tagline">Hunt the clip you are craving</string>
+    <string name="hunt_hint">What are you hunting?</string>
+    <string name="hunt_go">HUNT</string>
+    <string name="poster_desc">Clip poster</string>
+
+    <string name="whisper_empty">Type something to hunt first</string>
+    <string name="whisper_offline">You are offline. Reconnect and hunt again.</string>
+    <string name="whisper_nothing">The hunt came back empty. Try other words.</string>
+    <string name="whisper_key_missing">The hunting key is missing</string>
+    <string name="whisper_key_bad">The hunting key was rejected</string>
+
+    <string-array name="date_filter_options">
+        <item>All Time</item>
+        <item>Today</item>
+        <item>This Week</item>
+        <item>This Month</item>
+    </string-array>
+</resources>
